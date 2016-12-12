@@ -1,0 +1,1 @@
+This Wordpress plugin is for the wonder carousel it will remove the watermark of the carousel
